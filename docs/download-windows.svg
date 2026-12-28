@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="82" viewBox="0 0 286 82" role="img" aria-labelledby="label">
+  <title id="label">Скачать для Windows · 0.1.0 Alpha  ·  ZIP  ·  202 МБ</title>
+  <rect x="3" y="4" width="280" height="74" rx="14" fill="#141517" stroke="#73767b"/>
+  <g fill="none" stroke="#fafafa" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="16" y="26" width="33" height="23" rx="3"/><path d="M32.5 49v7M25 56h15"/>
+    <path d="M256 30v14m-6-6 6 6 6-6m-15 9v4h18v-4"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="61" y="37" font-size="16" font-weight="700" textLength="171" lengthAdjust="spacingAndGlyphs" fill="#fff">Скачать для Windows</text>
+    <text x="61" y="56" font-size="13.5" fill="#d2d5da">0.1.0 Alpha  ·  ZIP  ·  202 МБ</text>
+  </g>
+</svg>
